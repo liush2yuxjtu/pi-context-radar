@@ -1,15 +1,25 @@
 {
   "name": "pi-context-radar",
   "version": "0.1.0",
-  "description": "Silent context-drop & microcompact radar with exact-handle local artifact recall for Pi Coding Agent.",
+  "description": "Catch silent mid-session context drops and truncated tool results in Pi Coding Agent, alert persistently, and give your model exact-handle verbatim line recall (recall_artifact).",
   "license": "MIT",
   "type": "module",
   "keywords": [
     "pi-package",
     "pi-extension",
-    "context",
-    "truncation",
+    "pi-coding-agent",
+    "context-radar",
+    "silent-context-drop",
+    "context-degradation",
     "microcompact",
+    "truncation",
+    "artifact-recall",
+    "exact-handle-recall",
+    "tool-results",
+    "context-observability",
+    "coding-agent",
+    "llm-context",
+    "context",
     "recall",
     "radar",
     "observability"
@@ -17,14 +27,17 @@
   "pi": {
     "extensions": [
       "./src/extension.ts"
-    ]
+    ],
+    "image": "https://raw.githubusercontent.com/liush2yuxjtu/pi-context-radar/main/assets/preview.png"
   },
   "files": [
     "src",
     "assets",
     "README.md",
     "CHANGELOG.md",
-    "LICENSE"
+    "LICENSE",
+    "llms.txt",
+    "docs"
   ],
   "peerDependencies": {
     "@earendil-works/pi-agent-core": "*",
@@ -38,5 +51,16 @@
   },
   "scripts": {
     "test": "node --test test/*.test.ts"
+  },
+  "homepage": "https://github.com/liush2yuxjtu/pi-context-radar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liush2yuxjtu/pi-context-radar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liush2yuxjtu/pi-context-radar/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

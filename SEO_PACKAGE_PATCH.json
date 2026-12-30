@@ -1,0 +1,42 @@
+{
+  "description": "Catch silent mid-session context drops and truncated tool results in Pi Coding Agent, alert persistently, and give your model exact-handle verbatim line recall (recall_artifact).",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "context-radar",
+    "silent-context-drop",
+    "context-degradation",
+    "microcompact",
+    "truncation",
+    "artifact-recall",
+    "exact-handle-recall",
+    "tool-results",
+    "context-observability",
+    "coding-agent",
+    "llm-context"
+  ],
+  "homepage": "https://github.com/liush2yuxjtu/pi-context-radar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liush2yuxjtu/pi-context-radar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/liush2yuxjtu/pi-context-radar/issues"
+  },
+  "files": [
+    "src",
+    "assets",
+    "docs",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "llms.txt"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/extension.ts"
+    ],
+    "image": "https://raw.githubusercontent.com/liush2yuxjtu/pi-context-radar/main/assets/preview.png"
+  }
+}

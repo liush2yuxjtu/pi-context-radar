@@ -1,0 +1,42 @@
+{
+  "name": "pi-context-radar",
+  "version": "0.1.0",
+  "description": "Silent context-drop & microcompact radar with exact-handle local artifact recall for Pi Coding Agent.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "context",
+    "truncation",
+    "microcompact",
+    "recall",
+    "radar",
+    "observability"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/extension.ts"
+    ]
+  },
+  "files": [
+    "src",
+    "assets",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  }
+}
